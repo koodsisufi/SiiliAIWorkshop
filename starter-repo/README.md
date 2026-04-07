@@ -15,8 +15,8 @@ Welcome! In this workshop you'll build your own AI agent that can reason about p
 
 ### 2. Clone this repo
 ```bash
-git clone https://github.com/YOUR_USERNAME/ai-agents-workshop.git
-cd ai-agents-workshop
+git clone https://github.com/koodsisufi/SiiliAIWorkshop.git
+cd SiiliAIWorkshop/starter-repo
 ```
 
 ### 3. Create a virtual environment
